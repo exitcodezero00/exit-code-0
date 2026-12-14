@@ -1,0 +1,7 @@
+orders.csv
+monthly_report.csv
+__pycache__/
+.venv/
+uv.lock
+*.pyc
+publier_github.bat
