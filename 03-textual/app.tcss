@@ -1,0 +1,17 @@
+#summary {
+    height: 3;
+    padding: 1 2;
+    background: $boost;
+    color: $success;
+    text-style: bold;
+}
+
+Input {
+    margin: 1 2 0 2;
+}
+
+DataTable {
+    height: 1fr;
+    margin: 1 2;
+    border: round $accent;
+}

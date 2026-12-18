@@ -6,3 +6,5 @@ uv.lock
 *.pyc
 publier_github.bat
 !02-uv/uv.lock
+*.svg
+logs.csv
