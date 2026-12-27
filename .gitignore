@@ -8,3 +8,8 @@ publier_github.bat
 !02-uv/uv.lock
 *.svg
 logs.csv
+trips.csv
+trips.parquet
+trips.duckdb
+expenses.db
+out/

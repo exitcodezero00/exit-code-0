@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expenses": {
+      "command": "uv",
+      "args": ["run", "server.py"]
+    }
+  }
+}
