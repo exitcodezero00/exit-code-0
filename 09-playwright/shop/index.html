@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Demo Shop</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Demo Shop</h1>
+    <div class="filters">
+      <label for="category">Category</label>
+      <select id="category"></select>
+      <label><input type="checkbox" id="sale"> On sale only</label>
+    </div>
+    <div id="cart">Cart: 0</div>
+  </header>
+  <p id="count">Loading...</p>
+  <main id="products"></main>
+  <nav>
+    <button id="prev" disabled>Previous</button>
+    <span id="page"></span>
+    <button id="next" disabled>Next</button>
+  </nav>
+  <dialog id="details" aria-labelledby="title">
+    <h2 id="title"></h2>
+    <table>
+      <thead><tr><th>Date</th><th>Price</th></tr></thead>
+      <tbody id="history"></tbody>
+    </table>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
