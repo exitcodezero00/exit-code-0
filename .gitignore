@@ -13,3 +13,6 @@ trips.parquet
 trips.duckdb
 expenses.db
 out/
+signups.jsonl
+swapped_ids.json
+clean.json
